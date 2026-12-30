@@ -1,0 +1,15 @@
+description: >
+  Set up a fresh Windows PC with one PowerShell script: list your tools, run it, and Chocolatey installs them all.
+topics:
+  - automation
+  - cli
+  - devops
+  - windows
+  - powershell
+  - powershell-script
+  - chocolatey
+  - software-installation
+  - windows-setup
+  - sysadmin
+  - it-tools
+homepage: ""

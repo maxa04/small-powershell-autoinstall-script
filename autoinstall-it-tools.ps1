@@ -18,9 +18,9 @@ if (-not (Get-Command choco -ErrorAction SilentlyContinue)) {
 }
 
 # Categorized list of packages
-$systemTools = @("gpu-z", "cpu-z", "hwinfo", "speecy", "openhardwaremonitor", "latencymon")
-$diskAndFileManagement = @("linux-reader", "crystaldiskinfo", "victoria", "dmde", "photorec", "defraggler", "partition-assistant-standard", "diskgenius", "hdtune", "macrium-reflect-free", "ultraiso")
-$dataRecoveryAndBackup = @("recuva", "backupper-standard", "registry-backup", "easeus-data-recovery")
+$systemTools = @("gpu-z", "cpu-z", "hwinfo", "speccy", "openhardwaremonitor", "latencymon")
+$diskAndFileManagement = @("linux-reader", "crystaldiskinfo", "victoria", "dmde", "photorec", "defraggler", "partition-assistant-standard", "diskgenius", "hdtune", "reflect-free", "ultraiso")
+$dataRecoveryAndBackup = @("recuva", "backupper-standard", "registry-backup")
 $securityAndPrivacy = @("eraser", "veracrypt", "stinger", "wireshark", "keepass", "autoruns", "malwarebytes")
 $fileAndTextEditors = @("fsviewer", "notepadplusplus", "winmerge", "vscode", "fiddler")
 $mediaTools = @("vlc", "irfanview")
